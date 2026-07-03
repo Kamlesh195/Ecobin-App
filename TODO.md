@@ -1,0 +1,6 @@
+- [x] Update FirebaseService init to handle missing Firebase config safely
+- [x] Run app and verify startup no longer crashes on Firebase initialization
+- [x] Diagnose login failure root cause from runtime logs (`API key not valid`)
+- [x] Ensure Android Firebase config file is correctly placed as `android/app/google-services.json`
+- [x] Improve FirebaseAuth error handling/messages in `auth_controller.dart`
+- [ ] Re-run app and verify login error message quality (and success once valid Firebase options are supplied)
